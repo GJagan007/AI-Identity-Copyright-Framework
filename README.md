@@ -3,8 +3,7 @@ A Research-Driven Framework for Protecting Digital Identity Ownership, Consent V
 
 ## Protecting Human Identity in the Age of Generative AI
 
-### Project Status
-🚧 Research & Architecture Phase
+### Currently in the Research & Architecture Phase
 
 ### Overview
 
@@ -49,9 +48,13 @@ Phase 5
 
 Building a future where every individual maintains ownership and control of their digital identity in AI-generated content.
 
-### Author
+### Creator
 
 Jagan G
+
++91 96320 54321
+
+oxfordjagan@gmail.com
 
 B.Tech CSE (AIML)
 
